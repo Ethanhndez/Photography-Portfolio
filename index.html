@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ethan Hernandez</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero-wrapper">
+    <div class="hero-sticky">
+      <img class="hero-img" src="" alt="Ethan Hernandez" id="hero-img" />
+      <div class="hero-name">Ethan Hernandez</div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <main class="portfolio">
+
+    <section class="chapter" id="high-school">
+      <h2 class="chapter-title">High School</h2>
+      <div class="grid" data-folder="(1)High_School" data-count="68"></div>
+    </section>
+
+    <section class="chapter" id="summer-22">
+      <h2 class="chapter-title">Summer 2022</h2>
+      <div class="grid" data-folder="(2)Summer_22" data-count="12"></div>
+    </section>
+
+    <section class="chapter" id="freshman-year">
+      <h2 class="chapter-title">Freshman Year</h2>
+      <div class="grid" data-folder="(3)Freshman_Year" data-count="10"></div>
+    </section>
+
+    <section class="chapter" id="summer-23">
+      <h2 class="chapter-title">Summer 2023</h2>
+      <div class="grid" data-folder="(4)Summer_23" data-count="43"></div>
+    </section>
+
+    <section class="chapter" id="sophomore-year">
+      <h2 class="chapter-title">Sophomore Year</h2>
+      <div class="grid" data-folder="(5)Sophomore_Year" data-count="181"></div>
+    </section>
+
+    <section class="chapter" id="summer-24">
+      <h2 class="chapter-title">Summer 2024</h2>
+      <div class="grid" data-folder="(6)Summer_24" data-count="170"></div>
+    </section>
+
+    <section class="chapter" id="junior-year">
+      <h2 class="chapter-title">Junior Year</h2>
+      <div class="grid" data-folder="(7)Junior_Year" data-count="100"></div>
+    </section>
+
+    <section class="chapter" id="summer-25">
+      <h2 class="chapter-title">Summer 2025</h2>
+      <div class="grid" data-folder="(8)Summer_25" data-count="211"></div>
+    </section>
+
+    <section class="chapter" id="senior-year">
+      <h2 class="chapter-title">Senior Year</h2>
+      <div class="grid" data-folder="(9)Senior_Year" data-count="120"></div>
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <button class="lb-arrow lb-prev" aria-label="Previous image">&#8592;</button>
+    <img class="lb-img" src="" alt="" />
+    <button class="lb-arrow lb-next" aria-label="Next image">&#8594;</button>
+  </dialog>
+
+  <!-- SITE NAME -->
+  <a class="site-name" href="#">Ethan Hernandez</a>
+
+  <!-- SOCIAL LINKS -->
+  <div class="social-links">
+    <a href="https://www.instagram.com/thisaintnow/" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+    </a>
+    <a href="mailto:ethanhernandez10@protonmail.com" class="social-btn" aria-label="Email">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <polyline points="2,4 12,13 22,4"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- AUTOSCROLL -->
+  <button class="autoscroll-btn" aria-label="Auto scroll">
+    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor">
+      <polygon points="6,4 20,12 6,20"/>
+    </svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor">
+      <rect x="5" y="4" width="4" height="16"/><rect x="15" y="4" width="4" height="16"/>
+    </svg>
+  </button>
+
+  <!-- THEME TOGGLE -->
+  <button class="theme-toggle" aria-label="Toggle light/dark mode">
+    <!-- moon: shown in dark mode -->
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+    </svg>
+    <!-- sun: shown in light mode -->
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="5"/>
+      <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+    </svg>
+  </button>
+
+  <!-- SIDE NAV -->
+  <nav class="side-nav" aria-label="Chapters">
+    <ul>
+      <li><a href="#high-school" data-label="High School" aria-label="High School"></a></li>
+      <li><a href="#summer-22" data-label="Summer 2022" aria-label="Summer 2022"></a></li>
+      <li><a href="#freshman-year" data-label="Freshman Year" aria-label="Freshman Year"></a></li>
+      <li><a href="#summer-23" data-label="Summer 2023" aria-label="Summer 2023"></a></li>
+      <li><a href="#sophomore-year" data-label="Sophomore Year" aria-label="Sophomore Year"></a></li>
+      <li><a href="#summer-24" data-label="Summer 2024" aria-label="Summer 2024"></a></li>
+      <li><a href="#junior-year" data-label="Junior Year" aria-label="Junior Year"></a></li>
+      <li><a href="#summer-25" data-label="Summer 2025" aria-label="Summer 2025"></a></li>
+      <li><a href="#senior-year" data-label="Senior Year" aria-label="Senior Year"></a></li>
+    </ul>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
