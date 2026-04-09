@@ -1,7 +1,7 @@
 // ── IMAGE BASE URL ───────────────────────────────────────
 // Update this to your CDN/cloud storage URL when deploying.
 // Example: 'https://pub-xxxx.r2.dev'
-const IMAGE_BASE = 'images';
+const IMAGE_BASE = 'https://res.cloudinary.com/dwourciez/image/upload';
 
 
 // ── HERO SCROLL REVEAL ───────────────────────────────────
@@ -41,7 +41,7 @@ const IMAGE_BASE = 'images';
 
   grids.forEach(grid => {
     const folder = grid.dataset.folder;
-    const count = parseInt(grid.dataset.count, 10);
+    const count = Number.parseInt(grid.dataset.count, 10);
     for (let i = 1; i <= count; i++) {
       const n = String(i).padStart(4, '0');
       const src = `${IMAGE_BASE}/${folder}/${folder}_${n}.jpg`;
